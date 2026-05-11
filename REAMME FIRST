@@ -1,2 +1,20 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+OBJECT-ORIENTED PROGRAMMING
+Final Term Project
+────────────────────────────────
+OOP Analysis of the pandas Library
+Library:   pandas
+Course:   BS Data Science — 2nd Semester
+Subject:   Object-Oriented Programming
+
+Date:   7 May 2026
+Submitted By
+Name	Student ID
+M. Sami	[ROLL NO.2100]
+M. Shzaib Abbas	[ROLL NO.]
+M. Dawood	[ROLL NO.2075]
+1.  Library Overview
+Okay so before we start, we want to be honest — when we first heard "analyze a Python library using OOP concepts," we were a bit nervous. But once we picked pandas, things started making a lot more sense. We use pandas in almost every data science lab, but we never really stopped to think about how it is built. This project helped us see the big picture.
+pandas is a free, open-source Python library that helps you work with data in table form. Think of it like a really powerful version of Microsoft Excel, but inside Python. It was created in 2008 by a man named Wes McKinney who was working at a finance company and was frustrated with how slow and messy data analysis was. He built pandas to solve his own problem, and now millions of people use it every day.
+The word pandas comes from "Panel Data" which is a statistics term for data collected over time for multiple subjects — like tracking 100 students' marks over 3 years. The library is great at handling exactly that kind of data.
