@@ -8,7 +8,7 @@ class StudentDataFrame(pd.DataFrame):
     Made by: M.Sami, M.Shziab, M.Dawood
     """
 
-    # FIX 1 & 2: Placed inside the class, fixed the smushed import statement,
+    # ERRORS WE FACED  FIX 1 & 2: Placed inside the class, fixed the smushed import statement,
     # and correctly bound the @property decorator to it.
     @property
     def _constructor(self):
