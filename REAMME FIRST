@@ -18,3 +18,14 @@ M. Dawood	[ROLL NO.2075]
 Okay so before we start, we want to be honest — when we first heard "analyze a Python library using OOP concepts," we were a bit nervous. But once we picked pandas, things started making a lot more sense. We use pandas in almost every data science lab, but we never really stopped to think about how it is built. This project helped us see the big picture.
 pandas is a free, open-source Python library that helps you work with data in table form. Think of it like a really powerful version of Microsoft Excel, but inside Python. It was created in 2008 by a man named Wes McKinney who was working at a finance company and was frustrated with how slow and messy data analysis was. He built pandas to solve his own problem, and now millions of people use it every day.
 The word pandas comes from "Panel Data" which is a statistics term for data collected over time for multiple subjects — like tracking 100 students' marks over 3 years. The library is great at handling exactly that kind of data.
+
+#What can pandas actually do?
+
+#Here are some real things people do with pandas every day:
+Load a CSV or Excel file into Python in one line of code
+Clean messy data — remove empty rows, fix wrong values, rename columns
+Filter data — for example, show only students who scored more than 70
+Group data — for example, find average marks per department
+Merge two tables together — like joining two Excel sheets by student ID
+Analyze time-series data — like daily temperature readings over a year
+Export cleaned data back to CSV, Excel, or even a database
