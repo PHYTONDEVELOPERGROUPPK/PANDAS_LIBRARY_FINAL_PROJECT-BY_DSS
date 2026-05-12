@@ -29,3 +29,14 @@ Group data — for example, find average marks per department
 Merge two tables together — like joining two Excel sheets by student ID
 Analyze time-series data — like daily temperature readings over a year
 Export cleaned data back to CSV, Excel, or even a database
+Installation
+Installing pandas takes 5 seconds. Open your terminal or command prompt and type:
+pip install pandas
+ 
+# If you use Anaconda (recommended for data science):
+conda install pandas
+
+After installing, you import it like this at the top of every Python file:
+import pandas as pd      # 'pd' is the shortcut everyone uses
+import numpy as np       # pandas uses numpy internally
+
